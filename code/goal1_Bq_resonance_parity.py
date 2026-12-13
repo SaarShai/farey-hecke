@@ -22,7 +22,7 @@ def hecke_w(q):
 def whiten(q):
     lam=lam_of(q); l21=-lam/2; l22=math.sqrt(1-l21**2)
     LTinv=np.array([[1.0,-l21/l22],[0.0,1.0/l22]])
-    Q=LTinv.T@np.array([[0,0.5],[0.5,0]])@LTinv
+    Q=[address removed]([[0,0.5],[0.5,0]])@LTinv
     c0=(Q[0,0]+Q[1,1])/2; Ac=(Q[0,0]-Q[1,1])/2; Bs=Q[0,1]
     amp=math.hypot(Ac,Bs); phistar=math.atan2(Bs,Ac)/2
     return lam,LTinv,c0,amp,phistar
