@@ -29,10 +29,10 @@ text = text.replace(
 text = text.replace(
     "\\author{Shin-ya Koyama}\n"
     "\\address{Department of Mechanical Engineering, Toyo University, 2100 Kujirai, Kawagoe-shi, 350-8585 Japan}\n"
-    "\\email{koyama@toyo.jp}",
+    "\\email{[address removed]}",
     "\\author{Shin-ya Koyama}\n"
     "\\address{Department of Mechanical Engineering, Toyo University, 2100 Kujirai, Kawagoe-shi, 350-8585 Japan}\n"
-    "\\email{koyama@toyo.jp}\n\n"
+    "\\email{[address removed]}\n\n"
     "\\author{Saar Shai}\n"
     "\\address{Independent researcher}\n"
     "\\email{saar.shai@gmail.com}",
