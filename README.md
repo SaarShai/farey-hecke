@@ -1,3 +1,5 @@
+> **Archived research workspace.** Curated, citable results now live at [github.com/SaarShai/mathematics](https://github.com/SaarShai/mathematics). This repository is read-only, and existing links keep working. It holds exploratory notes and calculations; cite a specific release or commit.
+
 # farey-hecke
 
 Consolidated mathematics-research repo (private). Combines:
