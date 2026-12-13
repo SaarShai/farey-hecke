@@ -1154,8 +1154,8 @@ Terminology: **ComCom** = our compound-compression project (disambiguate from Cl
 
 ## [2026-05-11] correspondence | Koyama Gmail record
 
-- Searched Gmail for direct Koyama correspondence: `in:anywhere (from:koyama@tmtv.ne.jp OR to:koyama@tmtv.ne.jp)`.
-- Result: 54 direct messages across 3 Gmail threads, not 2; no direct messages found for `koyama@toyo.jp`.
+- Searched Gmail for direct Koyama correspondence: `in:anywhere (from:[address removed] OR to:[address removed])`.
+- Result: 54 direct messages across 3 Gmail threads, not 2; no direct messages found for `[address removed]`.
 - Added `raw/farey-archive/correspondence/koyama-gmail-record-2026-05-11.md`.
 - Updated `correspondence/KOYAMA.md` and `projects/farey-research/koyama-correspondence.md`.
 - Latest incoming: 2026-05-04 19:46:20 +09:00, Koyama received the full replication bundle and will get back after the proposal deadline.
